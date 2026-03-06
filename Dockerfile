@@ -48,7 +48,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Устанавливаем Playwright и браузер Chromium
 RUN playwright install chromium
-RUN playwright install-deps chromium
 
 # Копируем код приложения
 COPY . .
@@ -58,3 +57,4 @@ RUN mkdir -p downloads
 
 # Запускаем бота
 CMD ["python", "bot.py"]
+
