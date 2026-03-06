@@ -185,9 +185,9 @@ TRANSLATIONS = {
     
     # Помощь
     "help": {
-        "ru": "❓ <b>Помощь</b>\n\n<b>Как пользоваться ботом:</b>\n1. Отправьте ссылку на файл с Freepik\n2. Дождитесь скачивания\n3. Получите файл в чате\n\n<b>Команды:</b>\n/start - Запустить бота\n/tariffs - Тарифы\n/profile - Ваш профиль\n/language - Сменить язык\n/help - Помощь\n\n<b>Поддержка:</b> @support",
-        "uz": "❓ <b>Yordam</b>\n\n<b>Botdan qanday foydalanish:</b>\n1. Freepik-dan fayl havolasini yuboring\n2. Yuklab olishni kuting\n3. Faylni chatda oling\n\n<b>Buyruqlar:</b>\n/start - Botni ishga tushirish\n/tariffs - Tariflar\n/profile - Profilingiz\n/language - Tilni o'zgartirish\n/help - Yordam\n\n<b>Qo'llab-quvvatlash:</b> @support",
-        "en": "❓ <b>Help</b>\n\n<b>How to use the bot:</b>\n1. Send a Freepik file link\n2. Wait for download\n3. Receive file in chat\n\n<b>Commands:</b>\n/start - Start bot\n/tariffs - Pricing\n/profile - Your profile\n/language - Change language\n/help - Help\n\n<b>Support:</b> @support"
+        "ru": "❓ <b>Помощь</b>\n\n<b>Как пользоваться ботом:</b>\n1. Отправьте ссылку на файл с Freepik\n2. Дождитесь скачивания\n3. Получите файл в чате\n\n<b>Команды:</b>\n/start - Запустить бота\n/tariffs - Тарифы\n/profile - Ваш профиль\n/language - Сменить язык\n/help - Помощь\n\n<b>Поддержка:</b> @uiminov",
+        "uz": "❓ <b>Yordam</b>\n\n<b>Botdan qanday foydalanish:</b>\n1. Freepik-dan fayl havolasini yuboring\n2. Yuklab olishni kuting\n3. Faylni chatda oling\n\n<b>Buyruqlar:</b>\n/start - Botni ishga tushirish\n/tariffs - Tariflar\n/profile - Profilingiz\n/language - Tilni o'zgartirish\n/help - Yordam\n\n<b>Qo'llab-quvvatlash:</b> @uiminov",
+        "en": "❓ <b>Help</b>\n\n<b>How to use the bot:</b>\n1. Send a Freepik file link\n2. Wait for download\n3. Receive file in chat\n\n<b>Commands:</b>\n/start - Start bot\n/tariffs - Pricing\n/profile - Your profile\n/language - Change language\n/help - Help\n\n<b>Support:</b> @uiminov"
     },
     
     # Ошибки
@@ -279,3 +279,4 @@ def get_subscription_name(subscription_type: str, lang: str = "ru") -> str:
     if subscription_type not in SUBSCRIPTION_NAMES:
         return subscription_type
     return SUBSCRIPTION_NAMES[subscription_type].get(lang, subscription_type)
+
